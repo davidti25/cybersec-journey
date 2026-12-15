@@ -1,0 +1,21 @@
+# Arquivos e anotacoes privadas (nao enviar para o GitHub publico)
+privado/
+*.private.md
+
+# Segredos e configuracoes locais
+.env
+.env.*
+*.pem
+*.key
+*.crt
+
+# Logs e arquivos temporarios
+*.log
+*.tmp
+
+# Sistema operacional e IDE
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

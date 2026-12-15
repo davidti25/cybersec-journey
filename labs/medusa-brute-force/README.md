@@ -47,7 +47,7 @@ medusa -h 192.168.56.101 -U usuarios.txt -P password.txt -M ftp
   - `-P`: Caminho para o arquivo com a lista de senhas.
   - `-M ftp`: Módulo do protocolo FTP.
 
-> 📸 ![Evidência Brute Force FTP](./desafio-medusa-imagens/test-brute-force-dicionário.png)
+> 📸 ![Evidência Brute Force FTP](./images/test-brute-force-dicionario.png)
 
 ---
 
@@ -73,7 +73,7 @@ medusa -h 192.168.56.101 -U usuarios.txt -p msfadmin -M smbnt
   - `-p msfadmin`: Senha única (em minúsculo) testada para todos os usuários.
   - `-M smbnt`: Módulo para o protocolo SMB/NetBIOS.
 
-> 📸 ![Evidência Password Spraying SMB](./desafio-medusa-imagens/password-spraying.png)
+> 📸 ![Evidência Password Spraying SMB](./images/password-spraying.png)
 
 ---
 
